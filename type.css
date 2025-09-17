@@ -1,0 +1,137 @@
+/* Estilo geral do corpo da página */
+body {
+    display: flex; /* Usa flexbox para alinhamento */
+    flex-direction: column; /* Alinha os itens em coluna */
+    align-items: center; /* Centraliza horizontalmente */
+    justify-content: center; /* Centraliza verticalmente */
+    height: 100vh; /* Ocupa a altura total da viewport */
+    margin: 0; /* Remove a margem padrão do body */
+    background-color: #e7b4ff; /* Cor de fundo suave */
+    font-family: Arial, sans-serif; /* Fonte padrão */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-image: url(); /* <- Nome atualizado aqui */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+
+/* Estilo para o contêiner principal da calculadora */
+.calculadora-container {
+    background-color: #c310c9; /* Fundo branco para a caixa da calculadora */
+    padding: 2rem; /* Espaçamento interno */
+    border-radius: 10px; /* Bordas arredondadas */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidade */
+    text-align: center; /* Centraliza o texto */
+    width: 300px; /* Largura fixa */
+    background-color: rgba(195, 16, 201, 0.95);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 300px;
+    border: 2px solid #fff;
+}
+
+/* Estilo para os títulos */
+h2 {
+    color: #333; /* Cor escura para o título principal */
+    margin-bottom: 1.5rem; /* Espaço abaixo do título */
+    color: #fff;
+    margin-bottom: 1.5rem;
+}
+
+h4 {
+    color: #555; /* Cor para o título do resultado */
+    margin-top: 1.5rem; /* Espaço acima do título */
+    color: #fff;
+    margin-top: 1.5rem;
+}
+
+/* Estilo para o formulário */
+form {
+    display: flex;
+    flex-direction: column; /* Organiza os elementos do formulário em coluna */
+    gap: 1rem; /* Espaço entre os elementos */
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Estilo para os campos de entrada */
+input[type="number"] {
+    width: calc(100% - 20px); /* Largura total com ajuste de padding */
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b611b6; /* Borda cinza */
+    border-radius: 5px; /* Bordas arredondadas */
+    border: 2px solid #fff;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-sizing: border-box; /* Garante que padding e border estejam incluídos na largura */
+    background-color: rgba(255, 255, 255, 0.8);
+    box-sizing: border-box;
+}
+
+/* Estilo para os rótulos */
+label {
+    text-align: left; /* Alinha o texto à esquerda */
+    color: #ff21f4; /* Cor do texto */
+    text-align: left;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Estilo para os botões */
+button {
+    padding: 12px;
+    border: none;
+    border: 2px solid #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease; /* Transição suave na cor */
+    color: #fff; /* Cor do texto branco */
+    transition: background-color 0.3s ease;
+    color: #fff;
+}
+
+/* Estilo para o botão de reset */
+button[type="reset"] {
+    background-color: #a83ce7; /* Cor vermelha para reset */
+    background-color: rgba(168, 60, 231, 0.9);
+}
+
+/* Estilo para os botões de operação */
+button:not([type="reset"]) {
+    background-color: #db34a3; /* Cor azul para as operações */
+    background-color: rgba(219, 52, 163, 0.9);
+}
+
+/* Efeito ao passar o mouse sobre os botões */
+button:hover {
+    opacity: 0.9; /* Diminui a opacidade */
+    opacity: 0.9;
+}
+
+/* Estilo para a div do resultado */
+#resultado {
+    background-color: #e7b4ff; /* Fundo cinza claro */
+    background-color: #e7b4ff;
+    padding: 15px;
+    margin-top: 1rem;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #2c3e50; /* Cor escura para o texto */
+    min-height: 25px; /* Garante uma altura mínima */
+
+    color: #2c3e50;
+    min-height: 25px;
+}
