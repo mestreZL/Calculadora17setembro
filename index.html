@@ -19,6 +19,11 @@
         <button type="button" onclick="calcular('subtrair')">Subtrair</button>
         <button type="button" onclick="calcular('multiplicar')">Multiplicar</button>
         <button type="button" onclick="calcular('dividir')">Dividir</button>
+        <br>
+        <label for="pokemon">Informe o pokemon</label>
+        <input id="pokemon" type="text"> <br><br>
+        <button type="button" onclick="inserirPokemon()">Confirmar</button>
+
     </form>
     <h4>Resultado:</h4>
     <div id="resultado"></div>
@@ -56,6 +61,20 @@
             .then(data => {
                 document.body.innerHTML += `<br><img src="${data[0].url}" width="300">`;
             });
+
+                function inserirPokemon() {
+            let pokemon = document.getElementById('pokemon').value;
+            fetch("https://pokeapi.co/api/v2/pokemon/" + pokemon)
+                .then(res => res.json())
+                .then(data => {
+                    console.log(data)
+                    document.body.innerHTML += '<p>Nome: ' + data.name + ', Altura: ' + data.height + ', Peso: ' + data.weight + '</p>';
+                    document.body.innerHTML += ` <img src="${data.sprites.front_default}" width="300"> `;
+                    document.body.innerHTML += ` <img src="${data.sprites.front_shiny}" width="300"> `;
+                });
+           
+        }
+        
           
     </script>
 </body>
